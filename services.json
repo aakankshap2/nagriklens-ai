@@ -1,0 +1,123 @@
+[
+  {
+    "id": "post_matric_scholarship",
+    "name": "Post-Matric Scholarship",
+    "category": "Education",
+    "target_group": "Eligible students pursuing education after secondary school",
+    "eligibility": [
+      "Must be a student pursuing post-secondary education",
+      "Must satisfy the applicable category and income requirements",
+      "Additional eligibility depends on the specific scholarship authority"
+    ],
+    "documents": [
+      "Aadhaar or valid identity proof",
+      "Student ID or admission proof",
+      "Income certificate where applicable",
+      "Bank account details",
+      "Educational certificates"
+    ],
+    "benefits": "Financial assistance may be provided toward eligible educational expenses.",
+    "steps": [
+      "Check eligibility on the applicable official scholarship portal",
+      "Prepare the required documents",
+      "Submit the application through the official portal",
+      "Track the application status"
+    ],
+    "source": "Verify current eligibility, documents, deadlines, and application procedure on the relevant official government scholarship portal before applying."
+  },
+  {
+    "id": "income_certificate",
+    "name": "Income Certificate",
+    "category": "Citizen Services",
+    "target_group": "Citizens who need official proof of family or individual income",
+    "eligibility": [
+      "Applicant must provide the information required by the issuing authority",
+      "Requirements and issuing authority vary by state"
+    ],
+    "documents": [
+      "Identity proof",
+      "Address or residence proof",
+      "Income-related supporting documents",
+      "Application form"
+    ],
+    "benefits": "Provides official income documentation that may be required for scholarships, benefits, and other services.",
+    "steps": [
+      "Check the applicable state government service portal",
+      "Prepare identity, residence, and income documents",
+      "Submit the application",
+      "Track the application and obtain the certificate when issued"
+    ],
+    "source": "Verify the current procedure and required documents on the applicable state government portal."
+  },
+  {
+    "id": "birth_certificate",
+    "name": "Birth Certificate",
+    "category": "Civil Registration",
+    "target_group": "Citizens requiring official proof of birth registration",
+    "eligibility": [
+      "Birth must be registered with the appropriate local authority",
+      "Requirements can vary depending on when and where the birth occurred"
+    ],
+    "documents": [
+      "Birth or hospital record where applicable",
+      "Parent or guardian identity proof",
+      "Address details",
+      "Application form"
+    ],
+    "benefits": "Provides official proof of birth required for many government and educational services.",
+    "steps": [
+      "Identify the appropriate local registration authority",
+      "Submit the required birth information and documents",
+      "Complete the registration process",
+      "Obtain the issued certificate"
+    ],
+    "source": "Verify the current registration process with the appropriate local government authority."
+  },
+  {
+    "id": "residence_certificate",
+    "name": "Residence Certificate",
+    "category": "Citizen Services",
+    "target_group": "Residents who require official proof of residence",
+    "eligibility": [
+      "Applicant must satisfy the residence requirements of the relevant state or local authority"
+    ],
+    "documents": [
+      "Identity proof",
+      "Address proof",
+      "Residence-related supporting documents",
+      "Application form"
+    ],
+    "benefits": "Provides official proof of residence that may be required for education, employment, and public services.",
+    "steps": [
+      "Check the applicable state or local government portal",
+      "Prepare the required documents",
+      "Submit the application",
+      "Track the application status"
+    ],
+    "source": "Verify current requirements and procedure with the applicable government authority."
+  },
+  {
+    "id": "disability_certificate",
+    "name": "Disability Certificate / UDID",
+    "category": "Accessibility",
+    "target_group": "Eligible persons with disabilities",
+    "eligibility": [
+      "Applicant must undergo the applicable disability assessment",
+      "Eligibility and assessment requirements are determined by the competent authority"
+    ],
+    "documents": [
+      "Identity proof",
+      "Address details",
+      "Medical or disability-related records where applicable",
+      "Recent photograph"
+    ],
+    "benefits": "Official disability documentation can help eligible persons access applicable government services and benefits.",
+    "steps": [
+      "Review the official UDID or relevant government process",
+      "Register or submit the required application",
+      "Complete the applicable assessment",
+      "Track the certificate or card status"
+    ],
+    "source": "Verify current eligibility and application requirements through the official government disability services portal."
+  }
+]
